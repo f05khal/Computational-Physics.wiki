@@ -29,7 +29,7 @@ for num in range(0,12,2):
 Both loops are doing the same function in a different way.
 
 5- conditionals are basically code structures that execute the code when they meet the requirements. These conditionals include if, else, elif etc. 
-# Test whether or not 18/2 is the same as 36/4
+    # Test whether or not 18/2 is the same as 36/4
 result1 = 18 / 2
 result2 = 36 / 4
 if result1 == result2:
