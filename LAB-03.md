@@ -51,3 +51,8 @@ def calculate(t,n_nuclei,dt,tau):
    n_nuclei[i]=n_nuclei[i-1]-(n_nuclei[i-1]/tau)*dt
  return t , n_nuclei
 ```
+
+Next, we visualized how close the calculated solution(Euler method) for the radioactive decay of nuclei is to the analytical solution. The analytical solution is represented using the black square markers and the analytical solution is represented by the red solid line.
+
+![image](https://github.com/user-attachments/assets/ccda0c2d-85af-4a92-8d2e-b1664944de8f)
+
