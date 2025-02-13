@@ -52,3 +52,7 @@ else:
 In this situation if statement is executed only if the condition is true; whereas else statement executes if the condition is false.
 
 6-functions are the reusable part of the block beneath the definition of the function. Functions break the code into segments and make it well maintained. Lastly, basic plotting is done by importing the matplot library and arranging the data to be plotted then making it more structured by adding x and y labels and title of the graphs. 
+
+
+![image](https://github.com/user-attachments/assets/419814b8-fcd9-41ed-b175-286c8c90f4fd)
+
