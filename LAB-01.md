@@ -1,12 +1,24 @@
 **LAB 1:**
+
+# Goals
+
 1-The goal of this lab is to reinforce the concepts of the python programming language. It was to also revisit python such as syntax, markings and printing formats etc. 
+
+# Overview
+
 Beginning with the syntax of python which helps to form a readable and easy to understand code. This includes variables, operators, data types and expressions. 
+
+```python
 myage = 50 # Or fill in your age here
+print("My age is {myage}")
+```
 
-
-print("My age is {myage}")This is not correctly formatted so we added f in the print statement 
+## Formatted Printing
+This is not correctly formatted so we added f in the print statement 
+```python
 myage = 21 # Or fill in your age here
 print(f"My age is {myage}")
+```
 f in the print command helps in inline substitution which enhances the readability and make it more structured
 
 2- moving forward, markdowns helps to create the headings, lists and tables etc. for example we create headings by placing #(pound key) before the phrase. When you place *(asterisk) before and after the phrase it is italicized.  
