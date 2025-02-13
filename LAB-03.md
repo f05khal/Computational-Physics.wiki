@@ -53,6 +53,13 @@ def calculate(t,n_nuclei,dt,tau):
 ```
 
 Next, we visualized how close the calculated solution(Euler method) for the radioactive decay of nuclei is to the analytical solution. The analytical solution is represented using the black square markers and the analytical solution is represented by the red solid line.
+The code for this graphical output was
+
+```python
+plt.plot(t,n_nuclei,'ks',markersize=6,label={"Nuclei count"})
+analytical_nuclei=N0*np.exp(-t/tau)
+plt.plot(t,analytical_nuclei,'r-',markersize=3,label="Analytical nulei count")
+```
 
 ![image](https://github.com/user-attachments/assets/ccda0c2d-85af-4a92-8d2e-b1664944de8f)
 
