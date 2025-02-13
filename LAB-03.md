@@ -63,3 +63,6 @@ plt.plot(t,analytical_nuclei,'r-',markersize=3,label="Analytical nulei count")
 
 ![image](https://github.com/user-attachments/assets/ccda0c2d-85af-4a92-8d2e-b1664944de8f)
 
+Lastly, we made a graph to check if the approximation of Euler method's decay value matches with the analytic solution. Especially when we are different time steps(Δt).
+
+![image](https://github.com/user-attachments/assets/6ec8cf4b-af73-4dcc-a960-2848447a0f63)
