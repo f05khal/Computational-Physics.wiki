@@ -5,12 +5,18 @@ The goal of this lab was to get an understanding of ordinary differential equati
 ## Euler Method:
 
 we used the Euler method to calculate the no of nuclei survived after the radio active decay. To show the number of nuclei survived changes with the time we used the equation 
+
 $$ \frac{dN}{dt} = - \frac{N}{\tau} $$
 in this equation
+
 * N = number of nuclei present
+
 * $\tau$ = half-live of the nuclei
+
 this equation can be integrated to get the analytical solution of how nuclei changes with time
+
 $$ N(t) = N_0 e^{-\frac{t}{\tau}} $$
+
 here Euler method is using the current value of N(t) and Delta t at the current point to estimate the next point
 
 # Overview:
