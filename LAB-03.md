@@ -1,7 +1,9 @@
 **Goals:**
+
 The goal of this lab was to get an understanding of ordinary differential equations. They tell us how a variable is being changed due to one variable such as position. In this lab we used Taylor series along with Euler method to model systems that do change with time. Taylor series are quite useful because it helps to approximate the function as an infinite sum of its calculated terms by using the calculated terms of its derivatives at one point. Similarly, the Euler method is a way to approximate the answers to ordinary differential equations. By using the Euler method we can predict the next value using the current value. 
 
 **Overview:**
+
 we began with writing a code which prepared the radioactive decay ordinary differential equation using with the help of euler method
 
 ```python
