@@ -18,7 +18,15 @@ this equation can be integrated to get the analytical solution of how nuclei cha
 
 $$ N(t) = N_0 e^{-\frac{t}{\tau}} $$
 
-here Euler method is using the current value of N(t) and Delta t at the current point to estimate the next point
+here Euler method is using the current value of 
+
+N(t) 
+
+and 
+
+Delta t
+ 
+at the current point to estimate the next point
 
 # Overview:
 
