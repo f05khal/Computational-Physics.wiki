@@ -1,10 +1,10 @@
 **LAB 1:**
 
-**# Goals:**
+# Goals:
 
 1-The goal of this lab is to reinforce the concepts of the python programming language. It was to also revisit python such as syntax, markings and printing formats etc. 
 
-**## Overview:**
+## Overview:
 
 Beginning with the syntax of python which helps to form a readable and easy to understand code. This includes variables, operators, data types and expressions. 
 
@@ -13,7 +13,7 @@ myage = 50 # Or fill in your age here
 print("My age is {myage}")
 ```
 
-**### Formatted Printing**
+ ### Formatted Printing
 
 This is not correctly formatted so we added f in the print statement 
 ```python
