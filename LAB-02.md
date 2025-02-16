@@ -1,10 +1,10 @@
-**LAB 02**
+# **LAB 02**
 
-**Goal:** 
+##  **Goal:** 
 
 the goal of this lab was to learn the visualization techniques using the Matplotlib.To get a hang of these visualization techniques we worked with histograms, polar plots, line plots and 3D plots. we learned to display images and histograms; and learned to display data using them. we used various physics related examples to demonstrate data for example:planks constant. 
 
-**1- WARM UP FUNCTIONS:**
+### **1- WARM UP FUNCTIONS:**
 
 
 we started off by practicing the basic python functions like modulo. Modulo is a function in which we divide two numbers and get the remainder
@@ -22,6 +22,7 @@ In this task we learned to import data(using wget) from any external file and th
 ```python 
 star_data = np.loadtxt('stars.txt') # this is loading the data from the file
 ```
+
 ![57B4FADF-D847-4969-8B77-C772581EDCB7](https://github.com/user-attachments/assets/b28cea92-d3f7-4682-bdd9-dc81242cbe26)
 
 **3-POLAR PLOT:**
@@ -48,6 +49,7 @@ for example:
 myimage = image.imread("Siena_Obs_3.jpg")#importing the image
 plt.imshow(myimage)#displaying the image
 ```
+
 in this we used the Matplotlib to display the image in the data.
 
 **5- FITTING A LINE TO DATA:**
@@ -57,6 +59,7 @@ for example:
 ```python
 c=np.polyfit(freq,volts,1)
 ```
+
 we used this line of code to make the line of best fit in the data.
 ![46C997B8-8AEC-467C-834F-71B3A7C5529B](https://github.com/user-attachments/assets/742a0be4-f103-41b4-8122-273742cf86b6)
 
