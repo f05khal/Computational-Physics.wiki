@@ -1,0 +1,2 @@
+# **Goals:**
+The goal of this lab is to use the Euler method to model systems that evolve over time.We can describe the physical systems using differential equations that shows how the properties changes with respect to time. Euler Method is really helpful to approximate the behavior of the system by breaking the time into small intervals. 
