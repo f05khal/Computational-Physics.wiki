@@ -31,7 +31,9 @@ print(f"myB2:{myB2}")
 ```
 
 Next we wrote the function that calculates the vertical acceleration considering both gravity and air resistance. Air resistance acts in the opposite direction to the velocity. We used the Giordano & Nakanashi equation to find the acceleration
+
 $$ a_{drag,y} = -\frac{B_2}{m} v ~v_y.$$
+
 The code to get ay(acceleration in the y direction) is
 
 ```python
