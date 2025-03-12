@@ -53,9 +53,13 @@ To visualize the motion of a mass on a spring we wrote the code and make the plo
 ![image](https://github.com/user-attachments/assets/dd1013b4-facd-424a-b70a-918a32e7a810)
 
 Next, we used the equation to calculate the overall mechanical energy on the mass of spring:
+
 $$ E = KE + PE  $$
+
 and the equation for one-dimensional oscillator that is moving only in the x direction, the total energy is: 
+
 $$ E = \frac{1}{2}m v_x^2 + \frac{1}{2} k x^2 $$
+
 then we plotted the total energy vs time for your Euler solution
 ```python
 KE=0.5*m*velocity**2
