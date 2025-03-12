@@ -49,6 +49,7 @@ def calculate(time,position,velocity,k,m,dt):
   return time,position,velocity
 ```
 To visualize the motion of a mass on a spring we wrote the code and make the plot.This plot helped us to visualize the graph over the analytical solution.
+
 ![image](https://github.com/user-attachments/assets/dd1013b4-facd-424a-b70a-918a32e7a810)
 
 Next, we used the equation to calculate the overall mechanical energy on the mass of spring:
