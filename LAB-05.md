@@ -1,6 +1,8 @@
 # **Goal:**
 The goal of this lab is to understand the principles of simple harmonic motion. specifically this lab was revolving around calculating the position, velocity and energy of the systems over time. we learned about the motion of the mass on the spring. we derived the analytical results for the simple harmonic oscillator using the equation of motion. 
+
 $$ x(t) = A cos(\omega t - \phi) $$
+
 where A is amplitude, omega is angular frequency and phi is phase constant. In this lab we used Euler method and Euler cromer method to model the motion of the harmonic oscillator. We also examined the conservation of the energy between Euler and Euler cromer method. 
 
 ## **Overview:**
