@@ -18,8 +18,11 @@ def trap(x,y):
 Following this we wrote the code to find the area under the half circle. The equation for the circle is:
 
 $$ r^2 = x^2 + y^2 $$
+
 In this situation we had the radius as 2 and we solved for the coordinates of y. we used the equation:
+
 $$ f(x) = y = \sqrt{2^2 - x^2} $$
+
 The code was
 ```python
 def mycircle(x,r=2):
@@ -44,10 +47,15 @@ print(f"area = {area:.5f}")
 ```
 The area for this was 6.28297 with a %error of 0.00335
 
-Moving forward, we wrote the function to implement Gaussian function $$  f(x) = \frac{1}{\sqrt{2 \pi} \sigma} e^{-\frac{1}{2}\left(\frac{x-\bar{x}}{\sigma}\right)^2} $$
+Moving forward, we wrote the function to implement Gaussian function
+ 
+$$  f(x) = \frac{1}{\sqrt{2 \pi} \sigma} e^{-\frac{1}{2}\left(\frac{x-\bar{x}}{\sigma}\right)^2} $$
+
 
 where:
+
 * $\bar{x}$ is the average of a distribution
+
 * $\sigma$ is the standard deviation of the distribution
 
 This function was returning the value for Gaussian function. This function was used to calculate probability distribution and to integrate it over different ranges. 
