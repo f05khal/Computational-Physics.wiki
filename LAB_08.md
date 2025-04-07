@@ -93,6 +93,7 @@ Then we downloaded sound data for the note plate on both piano and trumpet. We p
 piano_data=np.loadtxt('piano.txt')
 trumpet_data=np.loadtxt('trumpet.txt')
 ```
+
 ![image](https://github.com/user-attachments/assets/81c2164b-8ecd-42b4-84ef-ea28659b1420)
 
 
