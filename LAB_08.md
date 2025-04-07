@@ -53,5 +53,52 @@ month,nspots=np.loadtxt(filename,unpack=True)
 ```
 ![image](https://github.com/user-attachments/assets/4832ee13-4043-4f72-8e39-07c864bf3c19)
 
+In part 4, we created a square wave by summing multiple sine waves with different frequencies and amplitudes.We only used odd-numbered frequencies, and each wave had less strength than the one before it.
+```python
+T = 1# Period is 1 sec
+a0 = 1 # no DC offset
+w0 = 2*np.pi/T
+
+# try adding 50 sine functions together
+t=np.linspace(0,T,1000)
+sumwave=np.zeros(len(t))
+# let the frequency increase each time, and
+# let the amplitude decrease as the frequency increases
+
+for i in range(1,100,2):
+  # compute a new sine function
+  frequency=i*2*np.pi/2
+  amplitude=1/i
+
+  # plot the sine versus time
+  plt.plot(t,amplitude*np.sin(frequency*t))
+
+  # add the new function to the sum
+  sumwave+=amplitude*np.sin(frequency*t)
+# plot the sumwave vs time
+plt.plot(t,sumwave)
+plt.title("Approximation of square waves using sin waves")
+plt.xlabel("Time(s)")
+plt.ylabel("Amplitude")
+plt.legend()
+plt.grid()
+```
+![image](https://github.com/user-attachments/assets/2f7656a0-9a74-46f9-a750-dd84a8197117)
+
+Then we downloaded sound data for the note plate on both piano and trumpet. We plotted both waveforms to compare how their shapes differ. Even though the note is the same, the waveforms look different because each instrument has a unique sound quality.
+```python
+!wget http://www-personal.umich.edu/~mejn/cp/data/piano.txt
+!wget http://www-personal.umich.edu/~mejn/cp/data/trumpet.txt
+# load files
+piano_data=np.loadtxt('piano.txt')
+trumpet_data=np.loadtxt('trumpet.txt')
+```
+![image](https://github.com/user-attachments/assets/81c2164b-8ecd-42b4-84ef-ea28659b1420)
+![image](https://github.com/user-attachments/assets/1ecc6b61-cd25-4f90-923e-1e924515efc5)
+
+We analyzed the frequency spectrum of sound recordings of a piano and trumpet using the Fourier Transform. The recordings were sampled at 44,100 Hz, and the Fourier Transform was applied to decompose the sound signals into their frequency components.
+![image](https://github.com/user-attachments/assets/1cd329d8-9fa6-4e3f-ae37-1d2bbc9ba892)
+![image](https://github.com/user-attachments/assets/874563ee-0eb2-4a6f-a2e5-4b3bd7e35168)
+
 
 
