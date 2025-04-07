@@ -94,11 +94,11 @@ piano_data=np.loadtxt('piano.txt')
 trumpet_data=np.loadtxt('trumpet.txt')
 ```
 ![image](https://github.com/user-attachments/assets/81c2164b-8ecd-42b4-84ef-ea28659b1420)
-![image](https://github.com/user-attachments/assets/1ecc6b61-cd25-4f90-923e-1e924515efc5)
+
 
 We analyzed the frequency spectrum of sound recordings of a piano and trumpet using the Fourier Transform. The recordings were sampled at 44,100 Hz, and the Fourier Transform was applied to decompose the sound signals into their frequency components.
 ![image](https://github.com/user-attachments/assets/1cd329d8-9fa6-4e3f-ae37-1d2bbc9ba892)
-![image](https://github.com/user-attachments/assets/874563ee-0eb2-4a6f-a2e5-4b3bd7e35168)
+
 
 
 
