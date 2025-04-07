@@ -84,4 +84,41 @@ print(f"percent error = {perr:.5f}")
 ```
 This gave the area 0.683 with a %error of 0.09869.
 
+Then we used the built in function in python(scipy.integrate.trapezoid) for doing the numerical integration. This function was applied to calculate area under half circle and Gaussian distribution. 
+```python
+xs = np.linspace(-2,2,100)
+ys = mycircle(xs)
+# call scipy.integrate.trapezoid to perform the integration
+myarea = trapezoid(ys,xs)
+# print your result and the expected answer in a formatted print statement
+print(f"area of half circle from scipy trap = {myarea:.3f}")
+print(f"the accepted value = {2*np.pi:.3f}")
+```
+This area of half circle from scipy trap was 6.276 and the accepted value was 6.283. 
+
+After doing the Gaussian distribution we used the Monte Carlo method to calculate the area. We began by writing the code that determined the number of points below curve. This function also displayed the plot of the integrated function.
+```python
+def mcintegrate(N=1000,visualize=False):
+  """ monte carlo integration """
+  xrand = -2 + 4*np.random.random(N)
+  yrand = 2*np.random.random(N)
+  ycircle = mycircle(xrand)
+  good_values = yrand < ycircle
+  area_rectangle = 8
+  area = np.sum(good_values)/len(good_values)*area_rectangle
+  print(f"integral = {area:.5f}")
+  if visualize:
+    plt.figure()
+    plt.plot(xrand[good_values],yrand[good_values],'bo',label='good',markersize=6)
+    plt.plot(xrand[~good_values],yrand[~good_values],'ro',label='bad',markersize=6)
+    xline = np.linspace(-2,2,100)
+    yline = mycircle(xline)
+    plt.plot(xline,yline,'k-',lw=5,label='function')
+    plt.xlabel('x',fontsize=22)
+    plt.ylabel('y',fontsize=22)
+    plt.legend()
+```
+The output plot was 
+![image](https://github.com/user-attachments/assets/b4e06d5c-dfea-40b3-ac16-cee6d77da7ef)
+
 
