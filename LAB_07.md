@@ -66,7 +66,10 @@ def mygauss(x,mean,sigma):
   y = 1/np.sqrt(2*np.pi)/sigma*np.exp(-0.5*((x-mean)/sigma)**2)
   return y
 ```
-Then we implemented this function to find Gaussian between $ -\sigma \le x \le \sigma $
+Then we implemented this function to find Gaussian between
+
+ $ -\sigma \le x \le \sigma $
+
 ```python
 sigma = 1
 mean = 0
