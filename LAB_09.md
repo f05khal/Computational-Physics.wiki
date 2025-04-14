@@ -3,6 +3,7 @@ The goal of this lab was to analyze the seismic data from the earthquake in Mexi
 
 ## **Overview:**
 In this lab we divided the complex earthquake signal into basic frequency parts.The original signal was in the form of time domain but we converted it into frequency spectrum using a Fourier transform. We began by downloading the data and reading the file. 
+
 ```python
 !wget https://facultyweb.siena.edu/~rfinn/teaching/phys250/earthquakes-1984-1986.csv
 filename="earthquakes-1984-1986.csv"
@@ -13,6 +14,7 @@ Next, we made the scatter plot using the longitudes and latitudes to visualize t
 This also clarifies that earthquakes are not evenly distributed all around the world but, most of the earthquakes occurs near the tectonic plates.
 
 Moving forward, we plotted a histogram to see the how often the earth quakes of larger magnitudes occur and the range of earthquake magnitudes. 
+
 ```python
 mybins=np.arange(2,9,0.5)
 magnitude=equakes['mag']
@@ -33,6 +35,7 @@ plt.grid(True)
 plt.legend()
 ```
 <img width="719" alt="image" src="https://github.com/user-attachments/assets/f2d76252-c75d-405d-8a24-68b50dea1437" />
+
 This also shows that between 1984 and 1986 only 2 earthquakes had a magnitude of 8.0 so 2/19685 = 0.000102% which means earthquakes of such magnitude are very rare.
 
 Moreover, we analyzed the file contains data from a seismograph that was located in Mexico City at the time of the earthquake. This file contained the velocity, acceleration, time and displacement. 
@@ -43,6 +46,7 @@ waveform = Table.read(filename)
 print(waveform[:5])
 ```
 Then we plotted the amplitude, velocity and displacement against time to visualize the oscillations. We saw oscillations especially in the displacement graph. We observed around 61 oscillations during the shaking recorded in the given data.The period will be 1second.
+
 <img width="680" alt="image" src="https://github.com/user-attachments/assets/0496d203-d646-4686-918d-2d2fd113df64" />
 
 After this we used the Fourier transform to analyze th frequency spectrum of acceleration, velocity and displacement. 
