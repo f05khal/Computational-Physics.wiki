@@ -51,4 +51,21 @@ Then we plotted the amplitude, velocity and displacement against time to visuali
 
 <img width="680" alt="image" src="https://github.com/user-attachments/assets/0496d203-d646-4686-918d-2d2fd113df64" />
 
-After this we used the Fourier transform to analyze th frequency spectrum of acceleration, velocity and displacement. 
+After this we used the Fourier transform to analyze the frequency spectrum of acceleration, velocity and displacement. 
+```python
+N=len(time)
+dt=time[1]-time[0]
+accel_fft=np.fft.rfft(acceleration)
+vel_fft=np.fft.rfft(velocity)
+displ_fft=np.fft.rfft(displacement)
+frequencies=np.fft.rfftfreq(N,d=dt)
+
+#amplitudes(absolute values of FFt
+accel_amplitude=np.abs(accel_fft)/N
+vel_amplitude=np.abs(vel_fft)/N
+displ_amplitude=np.abs(displ_fft)/N
+```
+The output of the code was,
+
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/ef542d7d-f24b-45d3-9b5f-d3f65de879a8" />
+
