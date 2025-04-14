@@ -51,7 +51,7 @@ Then we plotted the amplitude, velocity and displacement against time to visuali
 
 <img width="680" alt="image" src="https://github.com/user-attachments/assets/0496d203-d646-4686-918d-2d2fd113df64" />
 
-After this we used the Fourier transform to analyze the frequency spectrum of acceleration, velocity and displacement. 
+After this we used the Fourier transform to analyze the frequency spectrum of acceleration, velocity and displacement unto Nyquist Frequency. 
 ```python
 N=len(time)
 dt=time[1]-time[0]
@@ -68,4 +68,24 @@ displ_amplitude=np.abs(displ_fft)/N
 The output of the code was,
 
 <img width="617" alt="image" src="https://github.com/user-attachments/assets/ef542d7d-f24b-45d3-9b5f-d3f65de879a8" />
+
+Followed by the plots where the amplitudes are large.
+
+<img width="643" alt="image" src="https://github.com/user-attachments/assets/6516fc0d-42fa-4c8e-872d-1aa870028d46" />
+
+We were given that the he scaling relation between resonant frequency/period and the number of stories in a building is:
+
+
+$$ f_0 = \frac{10}{N_{stories}} $$
+
+
+or
+
+
+$$ T_0 = 0.1 N_{stories} $$
+
+
+and based on this we found that engineers should avoid constructing buildings with 20 stories. It because the buildings which were most affected in the earthquake in Mexico were buildings with 20 stories. This is also because resonant frequencies were very close to dominant frequencies.
+
+The changes that I'll suggest to the buildings to avoid large scale destructions in future are; that structures of should be adjusted to avoid resonance. The new building which are being constructed should avoid 20. For the existing buildings shear walls and isolations should be recommended.
 
