@@ -10,7 +10,9 @@ filename="earthquakes-1984-1986.csv"
 equakes = Table.read(filename)
 ```
 Next, we made the scatter plot using the longitudes and latitudes to visualize the magnitude of the earth quakes around the globe. 
+
 <img width="699" alt="image" src="https://github.com/user-attachments/assets/0be6ad3e-fb8a-465b-a4aa-1959e9e14752" />
+
 This also clarifies that earthquakes are not evenly distributed all around the world but, most of the earthquakes occurs near the tectonic plates.
 
 Moving forward, we plotted a histogram to see the how often the earth quakes of larger magnitudes occur and the range of earthquake magnitudes. 
